@@ -1,0 +1,7 @@
+name: poetry_writing
+version: 0.1.0
+trigger: 帮我写诗
+description: 诗歌创作——写现代诗、古体诗、歌词式短诗与赠诗：先定意象与情绪，再打磨语言与节奏。不是堆砌华丽词藻，而是用具体的画面承载情感，让诗有呼吸、有留白。
+language: zh-CN
+license: MIT
+author: oaze-aigc
